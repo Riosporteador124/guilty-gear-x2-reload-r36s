@@ -10,6 +10,8 @@ Adquiere el juego en [Steam](https://store.steampowered.com/app/314030/Guilty_Ge
 
 **Versión requerida** · Windows de 32 bits · ZOO Digital Publishing
 
+**Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.**
+
 **Rendimiento en R36S** · 60 FPS estables en combate según Dani, con mediciones entre 58 y 61 FPS.
 
 ## Instalación
