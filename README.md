@@ -14,6 +14,19 @@ Adquiere el juego en [Steam](https://store.steampowered.com/app/314030/Guilty_Ge
 
 **Rendimiento en R36S** · 60 FPS estables en combate según Dani, con mediciones entre 58 y 61 FPS.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Guilty Gear X2 Reload.sh](src/Guilty%20Gear%20X2%20Reload.sh)
+
+El lanzador localiza los archivos del juego y configura el arranque. Los scripts de compatibilidad preparan los gráficos, la memoria y las bibliotecas.
+
+- [memory-session.sh](src/ggx2reload/compat/memory-session.sh)
+- [native-graphics.sh](src/ggx2reload/compat/native-graphics.sh)
+- [portcompat.sh](src/ggx2reload/compat/portcompat.sh)
+- [portlibs.sh](src/ggx2reload/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Instalación
 
 1. Extrae guilty-gear-x2-reload-r36s.zip en ports/ de la microSD. Deja Guilty Gear X2 Reload.sh junto a la carpeta ggx2reload/.
