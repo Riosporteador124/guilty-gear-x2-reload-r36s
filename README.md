@@ -1,10 +1,19 @@
-# Guilty Gear X2 #Reload · R36S
+<h1 align="center">Guilty Gear X2 #Reload</h1>
+<p align="center"><strong>Port por Dani · R36S</strong><br>PC · 60 FPS</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/tag/r36s-2026-12-23"><img src="guilty-gear-x2-reload.webp" width="760" alt="Guilty Gear X2 #Reload · Dani"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/download/r36s-2026-12-23/guilty-gear-x2-reload-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#si-no-arranca">Ayuda</a> · <a href="https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/tag/r36s-2026-12-23">Ver release</a></p>
 
-![Guilty Gear X2 #Reload · Dani](guilty-gear-x2-reload.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**[Descargar guilty-gear-x2-reload-r36s.zip](https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/download/r36s-2026-12-23/guilty-gear-x2-reload-r36s.zip)** · [Releases](https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases) · [SHA-256](SHA256SUMS.txt)
+[SHA-256](SHA256SUMS.txt)
 
-> **Copia original** · Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente. El ZIP del adaptador no incluye el juego.
+> **Copia original** · Necesitas tu propia copia original del juego de PC. El port utiliza los archivos directamente. El ZIP del port no incluye el juego.
 
 Adquiere el juego en [Steam](https://store.steampowered.com/app/314030/Guilty_Gear_X2_Reload/?l=spanish).
 
@@ -14,7 +23,7 @@ Adquiere el juego en [Steam](https://store.steampowered.com/app/314030/Guilty_Ge
 
 **Rendimiento en R36S** · 60 FPS estables en combate según Dani, con mediciones entre 58 y 61 FPS.
 
-## Código del adaptador
+## Código del port
 
 [Explorar el código en GitHub](src/) · [Guilty Gear X2 Reload.sh](src/Guilty%20Gear%20X2%20Reload.sh)
 
@@ -56,3 +65,7 @@ SHA-256 de referencia de `ggx2.exe`
 ```text
 af688cac37b25830b504d866d30fc74ca2038915b25b0cf9ee1431ae2c7a61e5
 ```
+
+## Créditos y licencias
+
+Port para Linux ARM por **Dani**. Los derechos del juego y sus recursos corresponden a sus autores. Cada componente de terceros conserva su licencia. Consulta los avisos incluidos en la descarga.
